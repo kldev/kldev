@@ -1,68 +1,43 @@
 # Krzysztof Łopuch
 
-**Senior Developer & Architect** · building on .NET 10, Java, Kotlin
+**Senior .NET Developer & Software Architect** · backend, architecture, legacy modernization
 
 <p>
   <img alt=".NET 10" src="https://img.shields.io/badge/.NET%2010-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img alt="C# 14" src="https://img.shields.io/badge/C%23%2014-239120?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAxLjUgMjEuMSA2Ljc1djEwLjVMMTIgMjIuNSAyLjkgMTcuMjVWNi43NXoiLz48dGV4dCB4PSIxMiIgeT0iMTYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjkuNSIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIzOTEyMCI%2BQyM8L3RleHQ%2BPC9zdmc%2B" />
+  <img alt="C#" src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white" />
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-  <img alt="PostgreSQL 18" src="https://img.shields.io/badge/PostgreSQL%2018-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
 </p>
 
-I help businesses solve real problems with modern web technologies: backend systems, architecture and legacy
-modernization, from the code all the way to the business decisions behind it.
+18+ years building business systems that companies run on every day: VoIP and unified communications, HR,
+recruitment and payroll, ERP modernization. I've been a sole developer in a startup, a full-stack engineer, a team
+lead and an architect, so I'm comfortable both in the code and in the room where the business decisions are made.
 
-## About me
+📍 Poland · remote / hybrid
 
-For over 18 years I've been designing and building software that companies rely on every day: from VoIP and unified
-communications platforms, through HR, recruitment and payroll systems, to ERP modernization.
+## What I'm good at
 
-I've worked as a sole developer in a startup, a full stack engineer, a team lead and an architect, so I understand both
-the code and the business behind it. Great products are built by strong teams, not individuals: I work closely with
-specialists and the business to deliver reliable systems, and I've built and led teams that ship.
+- **Backend on .NET** (main stack): ASP.NET Core, EF Core, Blazor, vertical slices, modular monoliths
+- **JVM when it fits**: Kotlin, Java, Spring Boot, Quarkus
+- **Databases**: PostgreSQL and SQL Server, including logic in procedures and query performance
+- **Architecture**: DDD, CQRS, event sourcing, event-driven systems (RabbitMQ, Kafka, Wolverine, MassTransit)
+- **Legacy modernization**: moving a large system to new technology step by step, without stopping the business
+  (strangler pattern, incremental migration)
+- **Delivery**: Docker, Kubernetes, Helm, GitOps (Argo CD, Flux)
+- **Leading teams**: building and leading teams that ship, working directly with the business
+- **AI-assisted development**: Claude Code with custom MCP servers in day-to-day work
 
-## What I do
+## Side projects
 
-- **Scalable backend systems**: C#, .NET, Java, Spring Boot, Kotlin
-- **Databases and performance**: PostgreSQL, SQL Server, MySQL, Oracle
-- **Modern architectures**: microservices, CQRS, DDD and event-driven systems (RabbitMQ, MassTransit, Kafka)
-- **Containers and GitOps**: Docker, Kubernetes, Helm, Argo CD, Flux
-- **Frontend and mobile**: React, TypeScript, Vue, Flutter
-- **Legacy modernization**: step by step, without stopping the business (strangler pattern, incremental migration)
-- **Modernizing** I can work on a large legacy ERP and rewrite into .NET 10 event-driven services running on Kubernetes.
+Each one is a complete, runnable application with documentation, built to try an architecture end to end.
 
-## Tools
-- AI-assisted development (Claude Code, custom MCP servers).
-- JetBrains **jd** (cli/CI tool)
-
-## This account
-
-This account is for side projects:
-
-- [**shipment.app.ef**](https://github.com/kldev/shipment.app.ef): a delivery operator's back office (Glovo-style). A
-  .NET 10 modular monolith with DDD bounded contexts, EF Core on PostgreSQL, an outbox and Wolverine runner, and the
-  Blazor UI and REST API in one host.
-- [**own.sso.app**](https://github.com/kldev/own.sso.app): Great SSO, one sign-in for a team's applications through
-  GitHub, Google or a work Microsoft account, with no passwords and no registration. Its own narrow OpenID Connect
-  provider (code + PKCE, rotating refresh tokens), a Blazor admin panel, a REST API and an MCP server for Claude Code;
-  .NET 10, EF Core on PostgreSQL 18 with Liquibase, RabbitMQ and Wolverine.
-- [**fitness.app.ef**](https://github.com/kldev/fitness.app.ef): the back office of gyms and fitness clubs: members,
-  versioned price lists and passes, a front desk with QR check-ins, classes with bookings and a waitlist, and a member
-  portal. A multi-tenant .NET 10 modular monolith with Blazor Server, EF Core on PostgreSQL 18 and an MCP server.
-- [**delivery.platform.app**](https://github.com/kldev/delivery.platform.app): an event-driven microservices platform
-  for deliveries, payments, driver settlements and financial reconciliation. Independent services in Kotlin (JVM 25,
-  Spring Boot, Quarkus) and C# (ASP.NET Core) cooperate through REST and Apache Kafka events, each with its own
-  PostgreSQL database, behind a YARP gateway and a Blazor operations portal.
-
-- [**crm.kotlin.db.app**](https://github.com/kldev/crm.kotlin.db.app): a small CRM (clients, teams, projects with
-  stages and comments) and a service desk with one event stream per ticket. Kotlin + Spring Boot 4 for the API and
-  identity, all data logic in plain T-SQL procedures on SQL Server 2025, no ORM; a React front end (TanStack + HeroUI).
-- [**fixer.ef.app**](https://github.com/kldev/fixer.ef.app): WeFix, maintenance requests for residential buildings:
-  residents report, company admins assign, technicians fix. .NET 10 Minimal API with vertical slices and a DDD status
-  machine, EF Core 10 on PostgreSQL 18, JWT, Angular 22 + Clarity.
-- [**marten.task.event.store**](https://github.com/kldev/marten.task.event.store): Halcyon, an internal service desk
-  built on an event store: requests to IT, legal, HR and other teams in one pool, deadlines by priority, attachments in
-  S3 and every change as an event in the ticket's stream. .NET 10, Blazor Server, Marten.
-- [**server.swarm.setup**](https://github.com/kldev/server.swarm.setup): one Ubuntu server running the demo
-  applications above on a one-node Docker Swarm, each at its own HTTPS address, built from its repository on the server,
-  with a local image registry and Mailpit.
+| Project | What it shows |
+|---|---|
+| [**delivery.platform.app**](https://github.com/kldev/delivery.platform.app) | Event-driven microservices for deliveries, payments, driver settlements and reconciliation. Kotlin (Spring Boot, Quarkus) and C# services talking over REST and Kafka, a database per service, YARP gateway, Blazor operations portal. |
+| [**own.sso.app**](https://github.com/kldev/own.sso.app) | A narrow OpenID Connect provider: one sign-in through GitHub, Google or Microsoft, code + PKCE, rotating refresh tokens. Blazor admin panel, REST API, MCP server. .NET 10, PostgreSQL 18, Liquibase, RabbitMQ, Wolverine. |
+| [**fitness.app.ef**](https://github.com/kldev/fitness.app.ef) | Multi-tenant back office for gyms: members, versioned price lists, QR check-ins, classes with waitlists, member portal. .NET 10 modular monolith, Blazor Server, EF Core, PostgreSQL 18. |
+| [**marten.task.event.store**](https://github.com/kldev/marten.task.event.store) | Internal service desk on an event store: every change is an event in the ticket's stream, deadlines by priority, attachments in S3. .NET 10, Blazor Server, Marten. |
+| [**fixer.ef.app**](https://github.com/kldev/fixer.ef.app) | Maintenance requests for residential buildings. .NET 10 Minimal API with vertical slices and a DDD status machine, EF Core 10, JWT, Angular + Clarity. |
+| [**car.bonus.app**](https://github.com/kldev/car.bonus.app) | A legacy T-SQL procedure rewritten into application logic, twice behind one API: Quarkus + Kotlin and .NET + EF Core. React 19 front end, SQL Server 2025. |
