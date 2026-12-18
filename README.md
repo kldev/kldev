@@ -3,7 +3,7 @@
 **Senior .NET Developer & Software Architect** · backend, architecture, legacy modernization
 
 <p>
-  <img alt=".NET 10" src="https://img.shields.io/badge/.NET%2010-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img alt=".NET 11" src="https://img.shields.io/badge/.NET%2011-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
   <img alt="C#" src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white" />
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
@@ -37,8 +37,7 @@ Each one is a complete, runnable application with documentation, built to try an
 |---|---|
 | [**delivery.platform.app**](https://github.com/kldev/delivery.platform.app) | Event-driven microservices for deliveries, payments, driver settlements and reconciliation. Kotlin (Spring Boot, Quarkus) and C# services talking over REST and Kafka, a database per service, YARP gateway, Blazor operations portal. |
 | [**own.sso.app**](https://github.com/kldev/own.sso.app) | A narrow OpenID Connect provider: one sign-in through GitHub, Google or Microsoft, code + PKCE, rotating refresh tokens. Blazor admin panel, REST API, MCP server. .NET 10, PostgreSQL 18, Liquibase, RabbitMQ, Wolverine. |
-| [**fitness.app.ef**](https://github.com/kldev/fitness.app.ef) | Multi-tenant back office for gyms: members, versioned price lists, QR check-ins, classes with waitlists, member portal. .NET 10 modular monolith, Blazor Server, EF Core, PostgreSQL 18. |
-| [**marten.task.event.store**](https://github.com/kldev/marten.task.event.store) | Internal service desk on an event store: every change is an event in the ticket's stream, deadlines by priority, attachments in S3. .NET 10, Blazor Server, Marten. |
+| [**software-house.app**](https://github.com/kldev/software-house.app) | A fictional software house, from the first talk with a client to the last approved hour. Two event-sourced modular monoliths that exchange only events, so either one can be down while the other works. .NET 11, Marten, Wolverine, PostgreSQL 18, RabbitMQ, Keycloak, YARP gateway, Blazor, Aspire. |
 | [**sdd.wiki.app**](https://github.com/kldev/sdd.wiki.app) | Self-hosted wiki for specs and docs as Markdown: spaces, page versions, spec-driven development (requirements, design, tasks), nightly S3 backups, and an MCP server so AI agents read and edit pages and specs. .NET 11 Minimal API with vertical slices, plain EF Core 11 on PostgreSQL 18, React 19. Work in progress. |
 | [**fixer.ef.app**](https://github.com/kldev/fixer.ef.app) | Maintenance requests for residential buildings. .NET 10 Minimal API with vertical slices and a DDD status machine, EF Core 10, JWT, Angular + Clarity. |
 | [**car.bonus.app**](https://github.com/kldev/car.bonus.app) | A legacy T-SQL procedure rewritten into application logic, twice behind one API: Quarkus + Kotlin and .NET + EF Core. React 19 front end, SQL Server 2025. |
